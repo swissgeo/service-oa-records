@@ -51,17 +51,17 @@ metadata:
       fr: https://www.swisstopo.admin.ch/fr/conditions-utilisation-geodonnees-et-geoservices-gratuit
       it: https://www.swisstopo.admin.ch/it/condizioni-utilizzo-geodati-e-geoservizi-gratuiti
   provider:
-    name: Bundesamt für Landestopografie swisstopo
-    url: https://www.swisstopo.admin.ch
+    name: SWISSGEO
+    url: https://swissgeo.ch
   contact:
-    name: KOGIS – Koordination, Geoinformation und Services
-    url: https://www.geo.admin.ch
+    name: c/o Bundesamt für Landestopografie swisstopo, KOGIS (Koordination, Geoinformation und Services)
+    url: https://swissgeoplatform.atlassian.net/servicedesk/customer/portals
     address: Seftigenstrasse 264
     city: Wabern
-    postalcode: "3084"
+    postalcode: "CH - 3084"
     country: Switzerland
     phone: +41 58 469 01 11
-    email: info@geo.admin.ch
+    email: info@swissgeo.ch
     role: pointOfContact
 
 resources:
