@@ -1,9 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>swissgeo/.github:renovate-preset"],
-  "reviewers": ["KeeTraxx", "asteiner-swisstopo", "rebert"],
+  "reviewers": ["KeeTraxx", "msom"],
   "baseBranchPatterns": ["develop"],
   "lockFileMaintenance": {
     "enabled": true
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Python major/minor versions are upgraded manually, see Dockerfile and pyproject.toml",
+      "matchDepNames": ["python"],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    }
+  ]
 }
